@@ -1,0 +1,13 @@
+{
+  "name": "staking-program-tests",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "npx ts-node test.ts"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.98.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
