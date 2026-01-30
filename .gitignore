@@ -1,0 +1,29 @@
+# Rust/Cargo
+target/
+Cargo.lock
+
+# Node.js
+node_modules/
+package-lock.json
+
+# Solana
+test-ledger/
+*.so
+
+# Environment
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

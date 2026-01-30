@@ -1,0 +1,22 @@
+
+
+[package]
+name = "pinocchio-memo"
+description = "Pinocchio helpers to invoke Memo program instructions"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+five8_const = "0.1.4"
+pinocchio = "0.10.1"
+solana-account-view = "1.0"
+solana-address = { version = "2.0", features = ["decode"] }
+solana-define-syscall = "4.0"
+solana-instruction-view = { version = "1.0", features = ["cpi"] }
+solana-program-error = "3.0"
+
+[package.metadata.solana]
+tools-version = "v1.48"
